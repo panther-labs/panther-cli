@@ -47,7 +47,7 @@ jobs:
         run: go test -v ./pkg/...
 
       - name: golangci-lint run
-        uses: golangci/golangci-lint-action@17ebc353996a2841dc0b207c184c1722a219b928
+        uses: golangci/golangci-lint-action@98253ec6cf3388160e271d6a02befe3e2e87b14d
         with:
           args: --timeout 10m --verbose --allow-parallel-runners --max-same-issues 0 --max-issues-per-linter 0
 
